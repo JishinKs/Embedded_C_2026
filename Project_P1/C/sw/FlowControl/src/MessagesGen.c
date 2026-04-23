@@ -19,5 +19,7 @@ CANFrame LDA_FC2 = {
     {0x00, 0x00, 0xFF, 0xAA, 0xBB, 0xCC, 0xDD, 0xEE},           // data
     LDA_FC2_DLC                                                 // dlc
 };
+CANFrame MSG_40 ={0x40,{0x00,0x00,0x00},16};
+CANFrame MSG_EXT ={0x12DD5528,{0x00,0x00,0x00},64};
 
 CANFrame CAN_MESSAGES[MESSAGES_COUNT];
